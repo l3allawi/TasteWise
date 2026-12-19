@@ -1,0 +1,12 @@
+owlready2
+rdflib
+fastapi
+uvicorn
+streamlit
+scikit-learn
+pandas
+numpy
+pyvis
+networkx
+folium
+pytest
