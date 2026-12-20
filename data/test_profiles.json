@@ -1,0 +1,115 @@
+[
+  {
+    "name": "P1 Chicken Tagine Everyday",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["Chicken", "Olive"],
+      "technique": "TagineCooking",
+      "occasion": "Everyday",
+      "diet_tags": ["Halal"]
+    },
+    "expected_dishes": [
+      "ChickenTagineWithPreservedLemonAndOlives",
+      "KeftaTagineWithEggs",
+      "VegetableTagine"
+    ]
+  },
+  {
+    "name": "P2 Vegan Tagine & Salads",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["Carrot", "Chickpea"],
+      "technique": "TagineCooking",
+      "occasion": "Everyday",
+      "diet_tags": ["Vegan", "Halal"]
+    },
+    "expected_dishes": ["VegetableTagine", "SevenVegetableCouscous", "Zaalouk"]
+  },
+  {
+    "name": "P3 Atlantic Coast Seafood",
+    "profile": {
+      "region": "AtlanticCoast",
+      "ingredients": ["Cilantro", "Cumin", "Garlic"],
+      "technique": "TagineCooking",
+      "occasion": "Everyday",
+      "diet_tags": ["Halal", "GlutenFree"]
+    },
+    "expected_dishes": ["FishTagineWithChermoula", "SardineBallsTagine"]
+  },
+  {
+    "name": "P4 Marrakech Slow-Cooked",
+    "profile": {
+      "region": "Marrakech",
+      "ingredients": ["Beef", "Cumin", "PreservedLemon"],
+      "technique": "TanjiaMethod",
+      "occasion": "Hospitality",
+      "diet_tags": ["Halal", "GlutenFree"]
+    },
+    "expected_dishes": ["Tanjia"]
+  },
+  {
+    "name": "P5 Fes Royal Bastilla",
+    "profile": {
+      "region": "Fes",
+      "ingredients": ["Almond", "Chicken", "Cinnamon"],
+      "technique": "Baking",
+      "occasion": "Wedding",
+      "diet_tags": ["Halal"]
+    },
+    "expected_dishes": ["Bastilla", "SeffaMedfouna", "KaabElGhazal"]
+  },
+  {
+    "name": "P6 Souss Argan & Almond",
+    "profile": {
+      "region": "Souss",
+      "ingredients": ["Almond", "ArganOil", "Honey"],
+      "occasion": "Hospitality",
+      "diet_tags": ["Vegetarian", "GlutenFree"]
+    },
+    "expected_dishes": ["Amlou"]
+  },
+  {
+    "name": "P7 Ramadan Evening Comfort",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["Chickpea", "Cilantro"],
+      "technique": "Simmering",
+      "occasion": "Ramadan",
+      "diet_tags": ["Halal", "DairyFree"]
+    },
+    "expected_dishes": ["Harira", "Chebakia", "Sellou", "Maakouda"]
+  },
+  {
+    "name": "P8 Friday Steamed Couscous",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["Couscous", "Chickpea", "Carrot"],
+      "technique": "Steaming",
+      "occasion": "Friday",
+      "diet_tags": ["Halal"]
+    },
+    "expected_dishes": ["SevenVegetableCouscous", "CouscousTfaya"]
+  },
+  {
+    "name": "P9 Eid Al-Adha Lamb Specialties",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["Almond", "Cinnamon", "Honey"],
+      "technique": "SlowCooking",
+      "occasion": "EidAlAdha",
+      "diet_tags": ["Halal", "GlutenFree"]
+    },
+    "expected_dishes": ["Mrouzia", "Mechoui", "Boulfaf"]
+  },
+  {
+    "name": "P10 Mint Tea & Hospitality",
+    "profile": {
+      "region": "Morocco",
+      "ingredients": ["GreenTea", "Mint", "Sugar"],
+      "technique": "Brewing",
+      "occasion": "Hospitality",
+      "diet_tags": ["Vegan", "GlutenFree", "NutFree"]
+    },
+    "expected_dishes": ["MoroccanMintTea", "OrangesWithCinnamon"]
+  }
+]

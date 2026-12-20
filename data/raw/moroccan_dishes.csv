@@ -1,0 +1,11 @@
+
+name,region,main_ingredient,technique,occasion,diet_type,prep_time,liked
+Msemen,Morocco,Flour,Griddling,Everyday,Vegetarian,60,1
+SevenVegetableCouscous,Morocco,Vegetables,Steaming,Everyday,Vegetarian,120,1
+Bastilla,Fes,Chicken,Baking,Wedding,Halal,150,0
+Harira,Morocco,Lentils,Simmering,Ramadan,Halal,90,1
+ChickenTagine,Morocco,Chicken,TagineCooking,Everyday,Halal,90,1
+VegetableTagine,Morocco,Vegetables,TagineCooking,Everyday,Vegetarian,75,1
+LambCouscous,Morocco,Lamb,Steaming,Family,Halal,120,0
+FishTagine,Coastal,Fish,TagineCooking,Family,Halal,80,0
+    

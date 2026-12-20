@@ -2,6 +2,7 @@ owlready2
 rdflib
 fastapi
 uvicorn
+pydantic
 streamlit
 scikit-learn
 pandas
@@ -9,4 +10,7 @@ numpy
 pyvis
 networkx
 folium
+altair
+pillow
+httpx
 pytest
