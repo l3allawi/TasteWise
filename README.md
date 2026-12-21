@@ -24,7 +24,7 @@ The project integrates knowledge engineering, semantic scoring & REST API design
 | Role | Layer | Key Modules & Assets | Responsibilities |
 |---|---|---|---|
 | **Student 1** | Ontology & Knowledge Base | `data/ontology/cuisine_marocain.owl`, `data/raw/moroccan_dishes.csv`, `src/ontology/` | OWL ontology modeling (`57` classes, `51` Moroccan dishes, `16` object properties, `6` data properties), Owlready2 loading, SPARQL execution, optional HermiT reasoning, and graph/facet extraction. |
-| **Student 2** | Recommendation Engine & API | `src/engine/`, `src/api/`, `src/utils/config.py`, `tests/` | Pydantic `UserProfile` validation, 5-criteria weighted scoring with missing-data coverage handling, ranking pipeline, `Precision@5` evaluation (`data/test_profiles.json`), and FastAPI REST endpoints. |
+| **TAMZOUIR MOURAD** | Recommendation Engine & API | `src/engine/`, `src/api/`, `src/utils/config.py`, `tests/` | Pydantic `UserProfile` validation, 5-criteria weighted scoring with missing-data coverage handling, ranking pipeline, `Precision@5` evaluation (`data/test_profiles.json`), and FastAPI REST endpoints. |
 | **Student 3** | Frontend & Visual Experience | `app/streamlit_app.py`, `app/assets/` | Clean SaaS-style Streamlit UI (**TasteWise AI**) with bilingual support (`EN` / `FR`), natural-language preference parsing, silent live-API + offline fallback mode, `51/51` dish photography (`app/assets/dishes/`), interactive Folium culinary map, and PyVis knowledge graph. |
 
 ---
@@ -125,18 +125,18 @@ TasteWise/
 │   │   └── cuisine_marocain.owl        # Moroccan Cuisine OWL ontology (Student 1)
 │   ├── raw/
 │   │   └── moroccan_dishes.csv         # Raw tabular dish records (Student 1)
-│   └── test_profiles.json              # Evaluation profiles (Student 2)
+│   └── test_profiles.json              # Evaluation profiles (TAMZOUIR MOURAD)
 ├── docs/
 │   ├── API_DOCUMENTATION.md            # REST endpoint specification
 │   └── TECHNICAL_EVALUATION.md         # Scoring & evaluation analysis
 ├── src/
 │   ├── api/
-│   │   ├── main.py                     # FastAPI application (Student 2)
-│   │   └── schemas.py                  # API response Pydantic models (Student 2)
+│   │   ├── main.py                     # FastAPI application (TAMZOUIR MOURAD)
+│   │   └── schemas.py                  # API response Pydantic models (TAMZOUIR MOURAD)
 │   ├── engine/
-│   │   ├── profile.py                  # UserProfile schema & validator (Student 2)
-│   │   ├── recommender.py              # Filtering, scoring & Top-N sorting (Student 2)
-│   │   └── scoring.py                  # Weighted scoring + coverage formulas (Student 2)
+│   │   ├── profile.py                  # UserProfile schema & validator (TAMZOUIR MOURAD)
+│   │   ├── recommender.py              # Filtering, scoring & Top-N sorting (TAMZOUIR MOURAD)
+│   │   └── scoring.py                  # Weighted scoring + coverage formulas (TAMZOUIR MOURAD)
 │   ├── ontology/
 │   │   ├── loader.py                   # Cached Owlready2 ontology loader (Student 1)
 │   │   ├── populate.py                 # CSV-to-OWL ingestion helper (Student 1)
